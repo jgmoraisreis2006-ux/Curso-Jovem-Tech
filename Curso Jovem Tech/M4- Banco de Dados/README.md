@@ -1,6 +1,6 @@
 # Banco de Dados - Sistema de Biblioteca Escolar
 
-Projeto de modelagem e implementação de banco de dados da squad **[NOME DA SQUAD]**, desenvolvido no **Curso Jovem Tech**.
+Projeto de modelagem e implementação de banco de dados desenvolvido no **Curso Jovem Tech**.
 
 ## Sobre o projeto
 
@@ -56,8 +56,6 @@ No **SQL Editor** do Supabase, execute os scripts nesta ordem:
 
 ## Equipe
 
-- [NOME 1]
-- [NOME 2]
-- [NOME 3]
+- [João Gabriel Morais Reis]
 
 Obs.: no BR Modelo Web os tipos das colunas aparecem como INT, por limitação da ferramenta. Os tipos reais (VARCHAR, DATE etc.) estão em Tabelas/01_create_tables.sql e no esquema do Supabase.
