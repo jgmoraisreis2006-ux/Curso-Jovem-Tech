@@ -1,6 +1,6 @@
 # Banco de Dados - Sistema de Biblioteca Escolar
 
-Projeto de modelagem e implementação de banco de dados desenvolvido no **Curso Jovem Tech**.
+Projeto de modelagem e implementação de banco de dados. Desenvolvido no **Curso Jovem Tech**.
 
 ## Sobre o projeto
 
