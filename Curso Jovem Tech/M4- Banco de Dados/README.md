@@ -56,6 +56,6 @@ No **SQL Editor** do Supabase, execute os scripts nesta ordem:
 
 ## Equipe
 
-- [João Gabriel Morais Reis]
+- João Gabriel Morais Reis
 
 Obs.: no BR Modelo Web os tipos das colunas aparecem como INT, por limitação da ferramenta. Os tipos reais (VARCHAR, DATE etc.) estão em Tabelas/01_create_tables.sql e no esquema do Supabase.
