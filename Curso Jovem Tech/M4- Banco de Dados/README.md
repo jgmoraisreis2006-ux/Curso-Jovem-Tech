@@ -14,8 +14,8 @@ O sistema controla os empréstimos de livros de uma biblioteca escolar. Ele regi
 
 ## Links
 
-- **Modelo no BR Modelo Web:** [COLE AQUI O LINK PÚBLICO]
-- **Banco no Supabase:** [COLE AQUI O LINK PÚBLICO]
+- **Modelo no BR Modelo Web:** [https://app.brmodeloweb.com/publicview/6b0e34c2b4a2722830bd6d5a]
+- **Banco no Supabase:** [https://supabase.com/dashboard/project/vncwhqouhkcguszsqlly/database/schemas]
 
 ## Modelagem
 
